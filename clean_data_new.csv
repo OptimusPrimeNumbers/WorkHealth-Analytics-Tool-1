@@ -1,0 +1,811 @@
+Age,Gender,treatment,work_interfere,no_employees,remote_work,benefits,care_options,seek_help,mental_health_consequence,phys_health_consequence,supervisor,mental_vs_physical,age_bucket,departments
+37,Female,Yes,Often,6-25,No,Yes,Not sure,Yes,No,No,Yes,Yes,35-44,R&D
+32,Male,No,Rarely,6-25,No,No,No,No,No,No,Yes,No,25-34,R&D
+31,Male,Yes,Often,26-100,No,No,Yes,No,Yes,Yes,No,No,25-34,Operations
+31,Male,No,Never,101-500,Yes,Yes,No,Don't know,No,No,Yes,Don't know,25-34,Staff functions
+33,Male,No,Sometimes,6-25,No,Yes,Not sure,Don't know,No,No,Yes,Don't know,25-34,R&D
+35,Female,Yes,Sometimes,1-5,Yes,No,No,No,Maybe,Maybe,No,Don't know,35-44,Sales
+39,Male,No,Never,1-5,Yes,No,Yes,No,No,No,No,No,35-44,Sales
+42,Female,Yes,Sometimes,101-500,No,Yes,Yes,No,Maybe,No,Yes,No,35-44,Staff functions
+23,Male,No,Never,26-100,No,Don't know,No,Don't know,No,No,Yes,Yes,18-24,Operations
+31,Male,Yes,Sometimes,6-25,Yes,Don't know,No,No,No,No,Yes,Don't know,25-34,R&D
+29,Male,No,Never,101-500,Yes,Don't know,Not sure,No,No,No,Yes,Don't know,25-34,Staff functions
+36,Male,No,Never,501-1000,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,35-44,Management
+27,Male,No,Never,6-25,No,Don't know,Not sure,Don't know,No,No,Some of them,Yes,25-34,R&D
+29,Female,Yes,Rarely,26-100,No,Yes,Not sure,No,No,No,Some of them,Don't know,25-34,Operations
+23,Male,Yes,Sometimes,26-100,Yes,Don't know,No,Don't know,Maybe,No,No,No,18-24,Operations
+32,Male,Yes,Sometimes,6-25,No,Yes,Yes,Don't know,Maybe,No,Yes,No,25-34,R&D
+46,Male,No,Sometimes,1-5,Yes,Yes,Not sure,Don't know,No,No,Yes,Yes,45-54,Sales
+29,Male,Yes,Sometimes,101-500,No,Yes,Yes,No,Maybe,No,Some of them,No,25-34,Staff functions
+31,Male,No,Never,1-5,Yes,No,No,No,No,No,Some of them,Yes,25-34,Sales
+46,Male,Yes,Often,26-100,Yes,Yes,Yes,No,Maybe,No,Yes,No,45-54,Operations
+33,Male,Yes,Rarely,26-100,No,Yes,Not sure,Yes,No,No,Yes,Don't know,25-34,Operations
+35,Female,Yes,Rarely,6-25,Yes,Yes,Yes,Don't know,No,No,Yes,Yes,35-44,R&D
+34,Male,Yes,Sometimes,26-100,Yes,Don't know,Not sure,Don't know,No,No,No,No,25-34,Operations
+37,Male,No,Sometimes,6-25,No,No,No,No,Yes,Maybe,No,No,35-44,R&D
+32,Male,No,Never,6-25,Yes,No,No,No,Yes,Yes,Some of them,No,25-34,R&D
+31,Male,No,Rarely,1-5,Yes,No,Yes,No,Yes,No,No,No,25-34,Sales
+30,Male,Yes,Sometimes,501-1000,Yes,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,Management
+42,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Yes,Maybe,No,Some of them,Don't know,35-44,Operations
+40,Female,Yes,Sometimes,1-5,No,Yes,Yes,No,Maybe,No,No,Yes,35-44,Sales
+27,Male,Yes,Rarely,6-25,No,No,Yes,No,No,No,Yes,Don't know,25-34,R&D
+29,Male,No,Rarely,1-5,No,No,No,No,Yes,Maybe,No,Don't know,25-34,Sales
+35,Male,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Production
+24,Male,Yes,Sometimes,6-25,No,No,No,No,Maybe,Maybe,No,No,18-24,R&D
+27,Male,Yes,Sometimes,1-5,No,No,Yes,No,Maybe,No,No,Yes,25-34,Sales
+18,Male,No,Often,6-25,No,No,Not sure,No,Yes,Maybe,Some of them,No,18-24,R&D
+30,Male,Yes,Sometimes,26-100,No,Don't know,No,No,No,No,No,Don't know,25-34,Operations
+38,Female,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Operations
+26,Male,No,Sometimes,1-5,No,No,Yes,No,No,No,Yes,Yes,25-34,Sales
+30,Male,Yes,Rarely,26-100,No,Yes,No,Don't know,Maybe,No,Yes,Don't know,25-34,Operations
+22,Male,Yes,Often,6-25,No,No,Yes,No,Maybe,No,No,Don't know,18-24,R&D
+32,Male,No,Never,1-5,Yes,Don't know,Not sure,No,Maybe,No,Yes,Don't know,25-34,Sales
+27,Other,Yes,Rarely,26-100,No,Yes,Yes,No,Maybe,No,No,Don't know,25-34,Operations
+24,Male,Yes,Sometimes,26-100,Yes,Don't know,No,No,No,Maybe,Yes,No,18-24,Operations
+33,Male,Yes,Often,6-25,Yes,Don't know,No,No,Yes,No,No,Don't know,25-34,R&D
+26,Female,Yes,Sometimes,26-100,Yes,Don't know,Not sure,Yes,No,No,Yes,Yes,25-34,Operations
+27,Male,No,Never,101-500,No,Yes,Not sure,Yes,No,No,Yes,Yes,25-34,Staff functions
+35,Male,No,Sometimes,6-25,No,Don't know,No,No,No,No,Yes,Don't know,35-44,R&D
+40,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Maybe,No,No,35-44,Production
+23,Female,Yes,Often,1-5,Yes,No,Not sure,No,No,No,Yes,Yes,18-24,Sales
+36,Male,No,Sometimes,101-500,Yes,Yes,No,Yes,Maybe,No,Some of them,Yes,35-44,Staff functions
+34,Male,No,Rarely,1-5,Yes,No,No,No,Maybe,No,No,Don't know,25-34,Sales
+28,Male,No,Never,26-100,No,No,No,No,Maybe,No,Some of them,Don't know,25-34,Operations
+34,Male,No,Never,6-25,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,25-34,R&D
+23,Other,No,Rarely,More than 1000,No,Yes,Yes,No,Maybe,No,Yes,No,18-24,Production
+33,Male,No,Never,More than 1000,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Yes,25-34,Production
+31,Male,No,Sometimes,1-5,Yes,No,No,No,No,No,Yes,Yes,25-34,Sales
+32,Male,Yes,Sometimes,26-100,Yes,No,No,No,Yes,No,No,No,25-34,Operations
+28,Male,No,Never,6-25,Yes,Don't know,No,Don't know,No,No,Some of them,Yes,25-34,R&D
+38,Male,No,Sometimes,101-500,Yes,Yes,Yes,Yes,No,No,Some of them,Yes,35-44,Staff functions
+23,Male,No,Never,26-100,No,Yes,Not sure,Don't know,No,No,Yes,Yes,18-24,Operations
+27,Other,Yes,Often,1-5,Yes,Yes,Yes,Yes,Maybe,Maybe,Yes,Yes,25-34,Sales
+33,Male,No,Never,More than 1000,No,No,No,No,Yes,No,No,No,25-34,Production
+39,Male,Yes,Often,6-25,No,No,No,No,Maybe,No,No,No,35-44,R&D
+34,Female,Yes,Rarely,501-1000,Yes,Yes,Not sure,Don't know,Yes,Maybe,Some of them,Don't know,25-34,Management
+29,Female,Yes,Sometimes,26-100,No,Yes,Yes,No,Maybe,No,Some of them,No,25-34,Operations
+31,Male,No,Never,501-1000,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Management
+40,Male,Yes,Sometimes,26-100,No,No,Yes,No,No,No,Yes,No,35-44,Operations
+25,Female,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,Maybe,No,Yes,Don't know,25-34,Operations
+29,Male,No,Never,26-100,No,Don't know,No,Don't know,No,No,Yes,No,25-34,Operations
+24,Male,No,Rarely,26-100,No,Don't know,Not sure,Don't know,Maybe,Maybe,No,Don't know,18-24,Operations
+31,Male,Yes,Sometimes,6-25,No,Don't know,No,No,No,No,Yes,No,25-34,R&D
+33,Other,Yes,Sometimes,6-25,No,No,Yes,No,Maybe,No,No,No,25-34,R&D
+30,Male,Yes,Often,1-5,No,No,Yes,No,No,No,Yes,Yes,25-34,Sales
+44,Female,No,Never,101-500,No,Yes,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,35-44,Staff functions
+33,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Operations
+29,Male,No,Never,More than 1000,No,Yes,Not sure,Don't know,No,No,Yes,Don't know,25-34,Production
+35,Male,No,Rarely,6-25,No,Yes,Not sure,No,No,No,Yes,Don't know,35-44,R&D
+35,Male,Yes,Sometimes,26-100,Yes,Don't know,Not sure,No,No,No,Yes,No,35-44,Operations
+28,Male,Yes,Rarely,6-25,No,No,No,No,Maybe,No,Yes,Don't know,25-34,R&D
+34,Male,No,Never,6-25,Yes,Yes,No,No,Maybe,No,No,Don't know,25-34,R&D
+32,Male,Yes,Sometimes,26-100,No,Yes,No,Yes,Maybe,No,Yes,Yes,25-34,Operations
+22,Male,Yes,Sometimes,501-1000,No,Yes,Yes,Don't know,Yes,No,No,No,18-24,Management
+28,Male,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Some of them,Yes,25-34,Operations
+45,Male,Yes,Rarely,6-25,Yes,Yes,Yes,Yes,No,No,Yes,Yes,45-54,R&D
+32,Male,No,Never,101-500,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,25-34,Staff functions
+26,Male,No,Never,6-25,No,Don't know,No,Don't know,No,No,Some of them,Don't know,25-34,R&D
+18,Male,Yes,Rarely,1-5,Yes,No,No,No,No,No,No,Don't know,18-24,Sales
+29,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,No,Don't know,25-34,Production
+33,Male,Yes,Sometimes,6-25,Yes,Don't know,No,Don't know,No,No,Yes,Yes,25-34,R&D
+36,Male,No,Often,6-25,No,Yes,No,No,Maybe,No,No,Don't know,35-44,R&D
+27,Male,No,Never,501-1000,No,Yes,No,Yes,Yes,No,No,Don't know,25-34,Management
+32,Male,Yes,Rarely,101-500,No,Yes,Yes,Yes,Yes,No,Yes,Don't know,25-34,Staff functions
+31,Male,No,Sometimes,6-25,No,No,No,No,Maybe,Maybe,No,Yes,25-34,R&D
+19,Male,Yes,Sometimes,6-25,No,Don't know,No,No,Yes,Yes,No,Don't know,18-24,R&D
+33,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Maybe,No,Some of them,No,25-34,Production
+32,Male,No,Rarely,1-5,Yes,No,Yes,No,Maybe,No,Some of them,Don't know,25-34,Sales
+27,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,25-34,Operations
+24,Male,Yes,Never,26-100,No,Don't know,No,No,No,No,Yes,Don't know,18-24,Operations
+28,Male,No,Never,6-25,No,Don't know,No,No,No,No,Yes,Yes,25-34,R&D
+39,Male,Yes,Often,More than 1000,No,Yes,Not sure,No,No,No,Yes,Don't know,35-44,Production
+38,Male,Yes,Sometimes,101-500,No,Don't know,No,Don't know,Maybe,No,Yes,Don't know,35-44,Staff functions
+24,Male,No,Never,6-25,No,No,No,No,Maybe,Maybe,Some of them,Don't know,18-24,R&D
+30,Male,Yes,Rarely,101-500,No,No,Yes,Yes,Yes,No,No,No,25-34,Staff functions
+32,Male,No,Never,26-100,No,Don't know,Not sure,No,No,No,Some of them,No,25-34,Operations
+28,Male,No,Rarely,6-25,Yes,No,No,No,No,No,Yes,Yes,25-34,R&D
+36,Male,No,Never,6-25,No,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,35-44,R&D
+27,Male,Yes,Sometimes,More than 1000,No,Don't know,No,Don't know,No,No,Some of them,Don't know,25-34,Production
+27,Male,Yes,Rarely,26-100,Yes,No,Yes,No,Maybe,No,Yes,Don't know,25-34,Operations
+25,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,No,No,Don't know,25-34,Operations
+25,Female,Yes,Sometimes,501-1000,No,Yes,No,No,Yes,Yes,Some of them,Don't know,25-34,Management
+31,Male,No,Never,More than 1000,No,Yes,No,Yes,No,No,Some of them,Don't know,25-34,Production
+26,Male,No,Rarely,6-25,No,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,R&D
+33,Female,Yes,Sometimes,1-5,No,No,Yes,Yes,No,No,Yes,Yes,25-34,Sales
+34,Male,No,Never,26-100,No,No,No,No,Maybe,No,Some of them,Don't know,25-34,Operations
+23,Male,No,Sometimes,1-5,No,No,No,No,Yes,No,No,No,18-24,Sales
+24,Male,No,Rarely,101-500,No,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,18-24,Staff functions
+26,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,No,No,Yes,Don't know,25-34,Production
+31,Male,Yes,Often,6-25,No,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,R&D
+22,Male,Yes,Never,More than 1000,No,Don't know,Not sure,No,Yes,Maybe,No,No,18-24,Production
+31,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Don't know,25-34,Operations
+32,Female,Yes,Often,6-25,Yes,Yes,Not sure,Don't know,No,No,Yes,Yes,25-34,R&D
+45,Female,Yes,Sometimes,1-5,No,Yes,No,No,No,No,Yes,Yes,45-54,Sales
+29,Male,No,Never,6-25,Yes,No,No,No,Maybe,Maybe,Yes,No,25-34,R&D
+28,Female,No,Never,26-100,No,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,Operations
+45,Male,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Yes,Yes,Some of them,Don't know,45-54,Production
+43,Male,Yes,Often,More than 1000,Yes,Yes,Not sure,Don't know,Yes,Maybe,No,No,35-44,Production
+24,Male,No,Sometimes,6-25,No,Don't know,No,Don't know,Maybe,No,Yes,Yes,18-24,R&D
+35,Female,Yes,Never,More than 1000,No,Yes,Not sure,No,Maybe,No,No,Don't know,35-44,Production
+38,Female,Yes,Often,1-5,Yes,No,Yes,No,Maybe,Maybe,Some of them,Don't know,35-44,Sales
+28,Male,Yes,Sometimes,26-100,No,Yes,No,No,Maybe,Maybe,No,No,25-34,Operations
+28,Male,No,Sometimes,26-100,No,No,No,No,Yes,Maybe,No,Don't know,25-34,Operations
+35,Male,Yes,Rarely,6-25,No,No,No,No,No,No,Yes,Don't know,35-44,R&D
+32,Female,No,Sometimes,101-500,No,No,No,No,Yes,Yes,No,No,25-34,Staff functions
+31,Other,No,Never,6-25,No,No,No,No,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+35,Female,No,Never,501-1000,Yes,Don't know,Not sure,No,Maybe,Maybe,No,Don't know,35-44,Management
+26,Male,No,Rarely,More than 1000,No,Yes,No,No,No,No,Yes,No,25-34,Production
+28,Male,Yes,Sometimes,More than 1000,No,Don't know,No,No,Maybe,Maybe,No,Don't know,25-34,Production
+27,Female,Yes,Sometimes,26-100,No,Yes,No,No,No,No,Some of them,Yes,25-34,Operations
+41,Male,Yes,Often,6-25,Yes,No,Not sure,No,Maybe,Maybe,Some of them,Don't know,35-44,R&D
+37,Male,No,Sometimes,1-5,No,No,Yes,No,Yes,No,No,Don't know,35-44,Sales
+32,Male,Yes,Sometimes,101-500,Yes,Don't know,Not sure,No,Yes,Maybe,No,No,25-34,Staff functions
+21,Male,Yes,Sometimes,6-25,Yes,No,Yes,No,No,No,Some of them,Yes,18-24,R&D
+30,Male,Yes,Often,26-100,No,No,Yes,No,Maybe,No,Yes,Don't know,25-34,Operations
+24,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,18-24,Operations
+26,Male,Yes,Often,1-5,Yes,No,No,No,Yes,No,No,Don't know,25-34,Sales
+32,Female,Yes,Sometimes,6-25,No,Don't know,No,No,Yes,Maybe,Some of them,No,25-34,R&D
+27,Female,Yes,Sometimes,1-5,Yes,No,No,Don't know,No,No,No,Don't know,25-34,Sales
+30,Male,Yes,Often,6-25,Yes,Yes,Yes,No,No,No,Yes,Yes,25-34,R&D
+28,Male,No,Rarely,6-25,No,Don't know,No,No,No,No,Some of them,Don't know,25-34,R&D
+28,Male,Yes,Sometimes,More than 1000,No,No,Yes,No,Yes,No,Some of them,No,25-34,Production
+23,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Yes,Yes,18-24,Operations
+32,Male,No,Rarely,1-5,Yes,No,Yes,No,No,No,Yes,Yes,25-34,Sales
+34,Male,No,Sometimes,1-5,Yes,Don't know,Not sure,Yes,Yes,Yes,No,Yes,25-34,Sales
+24,Male,No,Never,6-25,No,Yes,Not sure,Don't know,Maybe,No,No,Yes,18-24,R&D
+26,Male,Yes,Sometimes,1-5,No,No,Yes,No,Maybe,No,Some of them,Yes,25-34,Sales
+36,Male,Yes,Sometimes,26-100,No,Yes,No,Yes,Maybe,No,Some of them,Don't know,35-44,Operations
+41,Male,Yes,Rarely,501-1000,Yes,Yes,Yes,Don't know,Maybe,Maybe,No,No,35-44,Management
+38,Male,No,Sometimes,26-100,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,Yes,No,35-44,Operations
+25,Male,No,Never,26-100,No,No,No,No,Yes,Maybe,No,No,25-34,Operations
+37,Male,Yes,Often,26-100,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,35-44,Operations
+34,Male,Yes,Sometimes,1-5,No,No,No,No,Maybe,No,Some of them,No,25-34,Sales
+33,Male,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Yes,Don't know,25-34,Operations
+27,Male,No,Never,More than 1000,Yes,Yes,Yes,Don't know,No,No,Yes,Yes,25-34,Production
+40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Maybe,No,No,35-44,Production
+32,Male,Yes,Sometimes,1-5,Yes,No,No,No,Maybe,No,Yes,Don't know,25-34,Sales
+31,Male,Yes,Rarely,101-500,Yes,Yes,Yes,Don't know,No,No,Yes,Yes,25-34,Staff functions
+24,Male,No,Sometimes,6-25,No,Don't know,No,Don't know,No,No,Yes,Don't know,18-24,R&D
+29,Male,No,Often,6-25,No,No,No,No,Yes,No,No,Don't know,25-34,R&D
+23,Female,Yes,Sometimes,6-25,No,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Yes,18-24,R&D
+42,Male,No,Never,6-25,Yes,No,Yes,Yes,No,No,Yes,Yes,35-44,R&D
+25,Male,Yes,Often,6-25,No,No,Yes,No,Yes,Maybe,No,No,25-34,R&D
+27,Female,Yes,Rarely,6-25,No,Yes,No,No,Maybe,Maybe,No,Don't know,25-34,R&D
+27,Male,No,Sometimes,6-25,Yes,No,Yes,No,Yes,Yes,Some of them,No,25-34,R&D
+30,Male,Yes,Sometimes,101-500,Yes,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Staff functions
+29,Male,Yes,Rarely,6-25,No,No,Yes,No,Maybe,No,Some of them,No,25-34,R&D
+41,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,No,No,No,Yes,Yes,35-44,Operations
+32,Male,Yes,Sometimes,1-5,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,25-34,Sales
+37,Female,Yes,Often,26-100,No,Yes,Yes,No,Maybe,No,Some of them,Don't know,35-44,Operations
+32,Male,No,Never,6-25,Yes,No,No,No,No,No,Yes,Don't know,25-34,R&D
+30,Male,No,Sometimes,1-5,Yes,No,No,No,No,No,Some of them,No,25-34,Sales
+34,Male,No,Sometimes,26-100,No,No,Yes,No,Maybe,Maybe,Some of them,Don't know,25-34,Operations
+38,Male,Yes,Rarely,26-100,Yes,Yes,No,No,Yes,No,No,No,35-44,Operations
+28,Male,No,Sometimes,6-25,No,No,Yes,No,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+23,Male,No,Sometimes,101-500,No,Don't know,No,Don't know,Maybe,No,No,No,18-24,Staff functions
+22,Male,Yes,Sometimes,6-25,Yes,Don't know,Not sure,Yes,Maybe,No,Yes,No,18-24,R&D
+27,Male,No,Never,6-25,No,No,No,No,Yes,No,No,Don't know,25-34,R&D
+18,Male,Yes,Sometimes,6-25,No,Don't know,No,Don't know,Yes,No,No,Don't know,18-24,R&D
+35,Male,Yes,Sometimes,26-100,No,Yes,Yes,No,Yes,No,Some of them,Don't know,35-44,Operations
+27,Male,Yes,Sometimes,6-25,No,No,No,No,Maybe,Maybe,Yes,Yes,25-34,R&D
+26,Female,Yes,Rarely,More than 1000,No,Yes,Not sure,Don't know,Maybe,No,Some of them,Don't know,25-34,Production
+18,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Some of them,Yes,18-24,Operations
+38,Female,Yes,Sometimes,1-5,No,No,Yes,No,No,Maybe,No,Don't know,35-44,Sales
+26,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Don't know,Maybe,No,No,Don't know,25-34,Production
+30,Male,No,Never,1-5,No,No,No,No,No,No,Yes,Yes,25-34,Sales
+35,Male,No,Never,More than 1000,No,Don't know,No,Don't know,Yes,Maybe,Some of them,Don't know,35-44,Production
+45,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,45-54,Production
+32,Male,No,Never,More than 1000,No,Yes,No,Don't know,Maybe,No,Some of them,Don't know,25-34,Production
+56,Male,Yes,Never,More than 1000,No,Yes,Not sure,Don't know,No,Maybe,Some of them,Don't know,55-64,Production
+30,Female,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,No,No,Yes,Yes,25-34,Operations
+33,Male,Yes,Sometimes,More than 1000,No,Yes,No,Yes,Yes,No,No,Don't know,25-34,Production
+37,Male,No,Never,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Don't know,35-44,Production
+23,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Some of them,Yes,18-24,Production
+31,Female,Yes,Sometimes,More than 1000,No,Yes,Not sure,Don't know,No,No,Yes,Yes,25-34,Production
+26,Male,No,Rarely,101-500,No,Yes,Not sure,Don't know,No,No,Yes,Don't know,25-34,Staff functions
+37,Female,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Production
+26,Male,Yes,Often,6-25,No,Yes,No,Don't know,Maybe,No,Some of them,Yes,25-34,R&D
+30,Other,Yes,Rarely,26-100,No,Yes,Not sure,No,Maybe,No,Yes,Don't know,25-34,Operations
+27,Male,No,Sometimes,101-500,No,Yes,Not sure,Yes,Maybe,No,Yes,Don't know,25-34,Staff functions
+35,Male,Yes,Rarely,101-500,No,Yes,Not sure,Yes,No,No,Yes,Don't know,35-44,Staff functions
+36,Male,Yes,Never,1-5,No,No,Yes,No,Maybe,No,Yes,Yes,35-44,Sales
+26,Male,Yes,Sometimes,More than 1000,No,Yes,Not sure,Don't know,Yes,No,No,No,25-34,Production
+22,Female,Yes,Often,More than 1000,No,Yes,Yes,Yes,Maybe,No,Some of them,Yes,18-24,Production
+41,Male,Yes,Rarely,101-500,Yes,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Staff functions
+29,Male,Yes,Sometimes,More than 1000,No,Yes,No,Don't know,Yes,No,Some of them,No,25-34,Production
+32,Male,No,Never,501-1000,No,Yes,Not sure,Yes,No,No,Yes,Yes,25-34,Management
+24,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,No,No,Don't know,18-24,Production
+25,Male,Yes,Rarely,6-25,No,Yes,No,No,Maybe,No,No,Don't know,25-34,R&D
+30,Female,No,Never,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Some of them,Don't know,25-34,Production
+25,Male,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Yes,No,No,Yes,Yes,25-34,Production
+30,Male,No,Never,1-5,Yes,No,Yes,No,Maybe,No,Some of them,Don't know,25-34,Sales
+25,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Yes,Maybe,No,No,25-34,Production
+45,Male,Yes,Often,1-5,No,No,No,No,No,No,No,Don't know,45-54,Sales
+46,Male,No,Never,26-100,No,Yes,Not sure,Don't know,No,No,Some of them,Don't know,45-54,Operations
+30,Male,Yes,Sometimes,26-100,No,Don't know,No,Don't know,Yes,Maybe,No,Don't know,25-34,Operations
+29,Female,No,Sometimes,More than 1000,No,Yes,Not sure,No,Maybe,Maybe,Some of them,Don't know,25-34,Production
+33,Female,No,Sometimes,26-100,Yes,No,Yes,No,Yes,Maybe,Some of them,No,25-34,Operations
+27,Male,No,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Yes,No,No,No,25-34,Production
+33,Male,No,Rarely,1-5,Yes,Don't know,No,No,Yes,Maybe,No,No,25-34,Sales
+25,Female,Yes,Sometimes,26-100,No,Yes,Yes,No,No,No,Yes,Don't know,25-34,Operations
+54,Male,Yes,Never,More than 1000,No,Don't know,No,Yes,No,No,Yes,Don't know,45-54,Production
+22,Male,No,Sometimes,More than 1000,No,Don't know,No,Don't know,Maybe,No,No,Don't know,18-24,Production
+25,Other,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Maybe,No,Some of them,Yes,25-34,Production
+27,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,No,Yes,25-34,Production
+30,Male,No,Never,6-25,No,No,No,Don't know,No,No,Yes,Yes,25-34,R&D
+26,Male,Yes,Often,More than 1000,No,Yes,Not sure,Yes,Maybe,No,No,Don't know,25-34,Production
+25,Female,No,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,No,25-34,R&D
+33,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,No,Some of them,Don't know,25-34,Operations
+34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,No,Don't know,25-34,Production
+34,Male,Yes,Sometimes,101-500,Yes,No,No,No,Yes,Yes,Some of them,Don't know,25-34,Staff functions
+34,Male,Yes,Rarely,26-100,Yes,No,No,Don't know,No,No,Yes,Yes,25-34,Operations
+28,Male,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Maybe,Maybe,No,No,25-34,Production
+36,Male,Yes,Often,101-500,No,No,Yes,No,No,No,Some of them,Don't know,35-44,Staff functions
+21,Male,Yes,Rarely,101-500,No,Yes,No,Don't know,No,No,Yes,Don't know,18-24,Staff functions
+41,Male,Yes,Often,More than 1000,No,Yes,No,Yes,Maybe,No,Some of them,No,35-44,Production
+55,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,55-64,Production
+32,Female,Yes,Sometimes,26-100,No,Yes,Yes,Yes,Maybe,No,Yes,Yes,25-34,Operations
+21,Female,Yes,Rarely,26-100,No,Don't know,Not sure,No,Yes,No,No,Don't know,18-24,Operations
+45,Male,Yes,Never,26-100,Yes,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,45-54,Operations
+27,Female,Yes,Rarely,More than 1000,No,Yes,Yes,No,Yes,Maybe,No,No,25-34,Production
+25,Female,Yes,Sometimes,26-100,Yes,Don't know,No,No,Maybe,No,Yes,Yes,25-34,Operations
+26,Female,Yes,Never,More than 1000,No,Yes,Yes,Yes,Maybe,No,No,Don't know,25-34,Production
+41,Male,Yes,Never,501-1000,No,Yes,Not sure,Don't know,No,No,Some of them,Don't know,35-44,Management
+27,Male,Yes,Rarely,More than 1000,No,Yes,No,Yes,No,No,Yes,Yes,25-34,Production
+31,Other,Yes,Sometimes,26-100,Yes,Yes,No,No,No,No,Yes,Don't know,25-34,Operations
+25,Male,Yes,Often,26-100,Yes,No,No,No,No,No,Yes,No,25-34,Operations
+26,Male,Yes,Sometimes,6-25,No,Don't know,No,No,Yes,Yes,No,No,25-34,R&D
+27,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Don't know,Maybe,Maybe,Yes,Don't know,25-34,Production
+42,Male,No,Never,501-1000,No,Don't know,Not sure,No,No,No,Yes,Don't know,35-44,Management
+29,Other,Yes,Sometimes,1-5,Yes,Yes,Yes,No,Yes,No,No,No,25-34,Sales
+25,Female,Yes,Sometimes,6-25,No,Don't know,Not sure,No,Yes,No,No,Don't know,25-34,R&D
+33,Female,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Maybe,No,No,Don't know,25-34,Production
+31,Male,No,Never,More than 1000,No,Don't know,No,Don't know,Yes,No,No,Don't know,25-34,Production
+26,Male,Yes,Often,26-100,Yes,Don't know,No,Don't know,No,No,Yes,Yes,25-34,Operations
+35,Male,No,Sometimes,6-25,No,No,No,No,Maybe,Maybe,Yes,No,35-44,R&D
+32,Female,No,Never,101-500,No,Don't know,Not sure,No,Maybe,No,Some of them,Don't know,25-34,Staff functions
+29,Male,Yes,Sometimes,101-500,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Yes,25-34,Staff functions
+26,Male,Yes,Often,6-25,No,Yes,Yes,No,Maybe,No,Yes,No,25-34,R&D
+28,Male,Yes,Sometimes,26-100,No,Yes,Yes,No,Maybe,No,No,No,25-34,Operations
+35,Male,Yes,Sometimes,101-500,No,Yes,Yes,No,Maybe,Maybe,Some of them,No,35-44,Staff functions
+29,Male,Yes,Sometimes,26-100,No,Don't know,No,No,Maybe,No,Some of them,Don't know,25-34,Operations
+33,Male,Yes,Never,26-100,Yes,Yes,Yes,Yes,Yes,Maybe,Some of them,Yes,25-34,Operations
+22,Male,No,Never,6-25,Yes,Don't know,No,No,No,No,Yes,Don't know,18-24,R&D
+33,Male,Yes,Often,More than 1000,Yes,Yes,Yes,No,Yes,No,No,No,25-34,Production
+21,Male,No,Never,More than 1000,No,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,18-24,Production
+31,Other,Yes,Sometimes,More than 1000,No,Don't know,No,No,Yes,Maybe,No,Yes,25-34,Production
+26,Female,Yes,Sometimes,101-500,Yes,Don't know,Not sure,Don't know,No,No,Some of them,Yes,25-34,Staff functions
+30,Male,No,Often,6-25,No,Don't know,No,Don't know,Maybe,No,Yes,Don't know,25-34,R&D
+30,Other,Yes,Sometimes,101-500,No,Don't know,Not sure,No,No,No,Yes,No,25-34,Staff functions
+34,Male,No,Never,6-25,No,No,No,No,No,No,Yes,Don't know,25-34,R&D
+55,Male,Yes,Sometimes,1-5,Yes,No,Yes,Don't know,Yes,Maybe,No,No,55-64,Sales
+28,Male,Yes,Rarely,1-5,Yes,Yes,No,No,No,No,Yes,Yes,25-34,Sales
+28,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,No,No,No,Yes,Yes,25-34,R&D
+32,Male,Yes,Sometimes,6-25,No,No,No,Don't know,No,No,Yes,Don't know,25-34,R&D
+24,Male,Yes,Sometimes,101-500,No,No,Yes,No,Yes,No,Some of them,No,18-24,Staff functions
+28,Male,No,Never,101-500,Yes,Don't know,No,No,Maybe,No,Yes,Yes,25-34,Staff functions
+24,Female,Yes,Rarely,6-25,No,No,No,No,Yes,No,Some of them,Yes,18-24,R&D
+33,Male,Yes,Often,1-5,Yes,No,No,No,Yes,Maybe,Some of them,Don't know,25-34,Sales
+34,Male,No,Sometimes,26-100,No,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,Operations
+27,Female,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,Maybe,Some of them,Don't know,25-34,Operations
+28,Male,No,Never,6-25,No,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,R&D
+23,Female,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,Maybe,No,No,Don't know,18-24,Operations
+29,Male,Yes,Rarely,1-5,Yes,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Sales
+26,Male,No,Sometimes,6-25,No,No,No,No,Maybe,Maybe,No,No,25-34,R&D
+36,Male,No,Rarely,More than 1000,Yes,Yes,No,Don't know,Maybe,No,No,Don't know,35-44,Production
+41,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,No,Yes,Yes,35-44,Production
+23,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,Yes,18-24,R&D
+39,Male,No,Often,More than 1000,No,Yes,No,Don't know,Yes,No,Some of them,No,35-44,Production
+26,Female,Yes,Sometimes,101-500,No,Yes,Yes,No,Yes,Maybe,Some of them,No,25-34,Staff functions
+24,Male,Yes,Rarely,26-100,No,Yes,Yes,No,No,No,Yes,Don't know,18-24,Operations
+43,Male,Yes,Often,6-25,Yes,Yes,Yes,No,No,No,Yes,Yes,35-44,R&D
+40,Other,No,Never,More than 1000,No,Yes,Yes,Don't know,Yes,Maybe,Some of them,Yes,35-44,Production
+30,Male,Yes,Often,More than 1000,No,Yes,Yes,No,Yes,No,No,No,25-34,Production
+34,Male,Yes,Sometimes,6-25,No,Don't know,Not sure,No,Yes,Yes,No,Don't know,25-34,R&D
+27,Male,Yes,Sometimes,101-500,No,Don't know,Not sure,Don't know,Yes,No,No,Don't know,25-34,Staff functions
+36,Male,No,Sometimes,More than 1000,No,Don't know,No,No,No,No,Yes,Don't know,35-44,Production
+27,Male,No,Rarely,6-25,No,No,Yes,No,Maybe,No,Some of them,No,25-34,R&D
+35,Male,No,Never,101-500,No,Yes,No,No,Yes,No,No,Don't know,35-44,Staff functions
+32,Male,No,Never,6-25,No,No,No,No,Maybe,No,No,Yes,25-34,R&D
+33,Female,No,Never,501-1000,No,Yes,Not sure,Yes,Maybe,No,Yes,Yes,25-34,Management
+28,Other,No,Sometimes,6-25,Yes,No,Yes,No,Yes,Maybe,No,Don't know,25-34,R&D
+26,Female,No,Never,26-100,No,Don't know,Not sure,No,Maybe,Maybe,No,No,25-34,Operations
+27,Male,Yes,Sometimes,6-25,Yes,Don't know,No,Don't know,Yes,No,Yes,Yes,25-34,R&D
+38,Male,Yes,Sometimes,26-100,Yes,No,No,No,Maybe,Maybe,Yes,Yes,35-44,Operations
+57,Male,Yes,Rarely,More than 1000,No,Yes,Yes,No,Maybe,No,Yes,No,55-64,Production
+28,Male,Yes,Sometimes,More than 1000,No,No,No,No,Yes,Maybe,Some of them,No,25-34,Production
+26,Male,No,Never,6-25,No,No,Yes,No,Maybe,No,Yes,No,25-34,R&D
+42,Female,Yes,Rarely,101-500,Yes,Yes,Yes,No,Yes,No,No,Don't know,35-44,Staff functions
+31,Male,Yes,Sometimes,101-500,Yes,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Staff functions
+58,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Maybe,No,Yes,Yes,55-64,Production
+29,Male,No,Sometimes,6-25,No,Don't know,No,No,Yes,No,No,No,25-34,R&D
+39,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,No,Some of them,No,35-44,Production
+34,Male,No,Sometimes,6-25,Yes,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,R&D
+57,Male,Yes,Sometimes,More than 1000,No,Yes,Not sure,Yes,Maybe,Maybe,No,Don't know,55-64,Production
+27,Male,Yes,Sometimes,6-25,No,No,Not sure,No,Yes,Maybe,No,No,25-34,R&D
+23,Male,Yes,Often,26-100,Yes,Don't know,No,Don't know,No,Maybe,Yes,Don't know,18-24,Operations
+43,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Maybe,No,Don't know,35-44,Production
+18,Female,Yes,Sometimes,1-5,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,18-24,Sales
+29,Male,Yes,Rarely,6-25,No,Yes,Yes,No,Maybe,No,No,Don't know,25-34,R&D
+48,Male,No,Never,6-25,No,Don't know,No,Don't know,Maybe,No,No,Don't know,45-54,R&D
+28,Female,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Yes,Maybe,No,Don't know,25-34,Operations
+30,Male,Yes,Often,1-5,Yes,No,Yes,No,No,No,Yes,Yes,25-34,Sales
+26,Male,No,Sometimes,6-25,No,No,No,No,Maybe,No,Yes,Yes,25-34,R&D
+24,Female,Yes,Sometimes,1-5,Yes,No,No,Don't know,No,No,Some of them,Don't know,18-24,Sales
+23,Female,Yes,Often,More than 1000,No,Yes,Not sure,No,Maybe,No,Some of them,Yes,18-24,Production
+25,Female,Yes,Often,1-5,Yes,Don't know,Not sure,No,Yes,No,No,No,25-34,Sales
+34,Male,No,Rarely,6-25,No,Don't know,Not sure,Don't know,No,No,Some of them,Yes,25-34,R&D
+35,Female,Yes,Sometimes,101-500,No,No,Yes,No,Yes,Maybe,No,No,35-44,Staff functions
+46,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,No,No,Yes,45-54,Production
+32,Male,Yes,Sometimes,6-25,Yes,Yes,No,No,No,No,Yes,Yes,25-34,R&D
+47,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,45-54,Production
+33,Female,Yes,Sometimes,501-1000,Yes,Yes,Yes,Yes,No,No,Some of them,Don't know,25-34,Management
+25,Female,No,Sometimes,6-25,No,No,No,No,Maybe,No,No,Yes,25-34,R&D
+39,Male,No,Never,26-100,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Operations
+38,Male,Yes,Sometimes,More than 1000,No,Yes,Not sure,Yes,Yes,No,No,No,35-44,Production
+46,Male,Yes,Rarely,501-1000,Yes,Yes,Not sure,Yes,No,No,Yes,Yes,45-54,Management
+33,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,Yes,Yes,Some of them,No,25-34,R&D
+34,Male,Yes,Often,26-100,No,No,Yes,No,Maybe,Maybe,Yes,No,25-34,Operations
+62,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Maybe,No,Yes,Yes,55-64,Production
+25,Male,No,Rarely,26-100,Yes,Don't know,Not sure,Don't know,Maybe,Yes,No,Don't know,25-34,Operations
+36,Male,Yes,Sometimes,1-5,Yes,Don't know,Yes,No,Maybe,No,Yes,Yes,35-44,Sales
+41,Female,Yes,Rarely,501-1000,Yes,Yes,Yes,Yes,Maybe,Maybe,Some of them,Yes,35-44,Management
+24,Male,No,Sometimes,1-5,No,Yes,Yes,Don't know,No,No,Some of them,Yes,18-24,Sales
+51,Male,Yes,Sometimes,26-100,Yes,No,Yes,No,Yes,Yes,No,Don't know,45-54,Operations
+29,Male,Yes,Sometimes,6-25,No,Yes,Yes,Yes,No,No,Some of them,Yes,25-34,R&D
+31,Female,Yes,Sometimes,101-500,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,Yes,Yes,25-34,Staff functions
+31,Male,Yes,Rarely,101-500,No,Yes,Yes,Yes,No,No,Yes,No,25-34,Staff functions
+27,Female,No,Sometimes,1-5,Yes,No,No,No,Yes,Maybe,No,No,25-34,Sales
+23,Male,No,Rarely,6-25,No,Don't know,No,Don't know,No,No,Yes,Yes,18-24,R&D
+21,Male,No,Never,26-100,No,Don't know,Not sure,No,Yes,Maybe,No,Don't know,18-24,Operations
+27,Female,Yes,Sometimes,6-25,No,No,Yes,No,Yes,No,Some of them,No,25-34,R&D
+39,Male,Yes,Often,26-100,Yes,Yes,Yes,Yes,Yes,No,Yes,No,35-44,Operations
+26,Male,Yes,Never,More than 1000,No,Don't know,No,Don't know,Maybe,No,No,No,25-34,Production
+27,Male,No,Never,6-25,No,Don't know,No,No,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+22,Female,Yes,Sometimes,501-1000,No,Yes,Yes,Don't know,No,No,Some of them,No,18-24,Management
+31,Female,Yes,Rarely,101-500,No,Yes,Yes,No,No,No,Yes,Yes,25-34,Staff functions
+32,Male,No,Never,6-25,No,Don't know,No,No,No,No,Yes,Yes,25-34,R&D
+28,Female,Yes,Often,101-500,Yes,Yes,No,Don't know,Yes,Yes,Some of them,No,25-34,Staff functions
+28,Other,Yes,Rarely,101-500,No,No,Not sure,No,Yes,Yes,Some of them,No,25-34,Staff functions
+30,Male,No,Never,26-100,Yes,Don't know,Not sure,Don't know,No,No,Yes,Yes,25-34,Operations
+36,Male,Yes,Sometimes,More than 1000,No,Yes,No,Yes,Yes,No,Yes,No,35-44,Production
+30,Male,No,Often,26-100,No,No,No,No,Maybe,No,Some of them,Don't know,25-34,Operations
+32,Male,Yes,Sometimes,6-25,No,No,No,No,No,No,Yes,Don't know,25-34,R&D
+29,Female,Yes,Sometimes,1-5,No,No,No,No,Maybe,No,Some of them,Yes,25-34,Sales
+21,Other,Yes,Sometimes,26-100,No,No,Yes,No,Maybe,No,Some of them,Yes,18-24,Operations
+27,Female,Yes,Rarely,101-500,Yes,No,No,No,Maybe,Maybe,Some of them,Don't know,25-34,Staff functions
+34,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Production
+22,Male,Yes,Sometimes,6-25,Yes,No,Not sure,Don't know,No,No,Yes,Yes,18-24,R&D
+27,Male,Yes,Sometimes,101-500,Yes,Don't know,No,Don't know,No,No,No,Yes,25-34,Staff functions
+33,Male,No,Never,More than 1000,No,Don't know,Not sure,Don't know,No,No,Yes,Yes,25-34,Production
+36,Male,Yes,Rarely,26-100,No,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,35-44,Operations
+40,Male,No,Never,26-100,No,No,No,No,No,No,Some of them,No,35-44,Operations
+28,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Maybe,No,No,No,25-34,Production
+39,Male,Yes,Sometimes,501-1000,No,Yes,Not sure,Don't know,Yes,Maybe,Yes,Don't know,35-44,Management
+32,Male,Yes,Sometimes,More than 1000,No,Yes,No,Yes,No,No,Some of them,Don't know,25-34,Production
+31,Male,No,Sometimes,More than 1000,No,Yes,Not sure,Don't know,Maybe,No,Some of them,No,25-34,Production
+38,Other,Yes,Sometimes,101-500,No,Don't know,No,No,Maybe,Maybe,No,Don't know,35-44,Staff functions
+23,Male,Yes,Rarely,1-5,No,No,Yes,No,Maybe,No,Yes,Yes,18-24,Sales
+42,Other,Yes,Often,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Yes,Don't know,35-44,Production
+27,Female,No,Sometimes,501-1000,No,Don't know,Not sure,Yes,No,No,Yes,Yes,25-34,Management
+26,Female,Yes,Sometimes,26-100,No,Yes,Yes,No,No,No,Yes,No,25-34,Operations
+50,Male,No,Never,26-100,Yes,No,Yes,No,No,No,No,No,45-54,Operations
+37,Male,No,Never,26-100,No,Don't know,No,Don't know,No,No,Yes,Yes,35-44,Operations
+33,Male,No,Sometimes,6-25,Yes,Don't know,Not sure,No,No,No,Yes,Yes,25-34,R&D
+29,Male,No,Never,26-100,Yes,Yes,Yes,No,Yes,No,No,No,25-34,Operations
+41,Male,Yes,Often,More than 1000,No,Yes,No,No,Maybe,Maybe,Some of them,Don't know,35-44,Production
+35,Male,No,Never,6-25,No,No,Yes,No,No,No,Yes,Yes,35-44,R&D
+27,Male,No,Sometimes,1-5,Yes,No,No,No,Yes,No,Yes,No,25-34,Sales
+27,Male,Yes,Often,101-500,Yes,No,No,No,Maybe,No,No,No,25-34,Staff functions
+29,Female,No,Never,26-100,No,Yes,Yes,No,Maybe,No,Some of them,Don't know,25-34,Operations
+31,Male,Yes,Sometimes,6-25,No,No,No,No,Maybe,No,Yes,Don't know,25-34,R&D
+43,Male,Yes,Sometimes,6-25,No,No,Yes,No,No,No,Yes,Don't know,35-44,R&D
+34,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,No,Maybe,No,Some of them,Don't know,25-34,Operations
+29,Male,Yes,Sometimes,26-100,No,Don't know,No,No,Yes,No,Some of them,Don't know,25-34,Operations
+19,Male,Yes,Sometimes,1-5,No,No,No,No,Maybe,Maybe,No,Don't know,18-24,Sales
+41,Male,Yes,Sometimes,More than 1000,No,Yes,Not sure,Yes,Maybe,No,Some of them,No,35-44,Production
+29,Male,No,Never,101-500,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Staff functions
+23,Male,No,Rarely,101-500,No,Yes,Not sure,Don't know,No,No,Some of them,Yes,18-24,Staff functions
+24,Female,Yes,Sometimes,101-500,No,Yes,Not sure,No,Yes,Maybe,No,No,18-24,Staff functions
+31,Male,Yes,Rarely,101-500,No,No,No,Don't know,Yes,Yes,No,No,25-34,Staff functions
+29,Male,No,Often,101-500,No,Yes,Yes,Yes,No,No,Yes,Don't know,25-34,Staff functions
+32,Male,No,Sometimes,101-500,No,No,Yes,No,Maybe,Maybe,Some of them,No,25-34,Staff functions
+50,Male,No,Sometimes,1-5,Yes,Don't know,No,Don't know,Yes,Maybe,Some of them,Don't know,45-54,Sales
+27,Male,No,Never,1-5,Yes,No,No,No,Yes,No,No,Don't know,25-34,Sales
+32,Male,Yes,Sometimes,6-25,No,No,Yes,No,No,No,Yes,Yes,25-34,R&D
+30,Male,No,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,No,No,No,25-34,Operations
+29,Male,No,Rarely,More than 1000,No,Yes,No,No,Yes,Maybe,No,Don't know,25-34,Production
+30,Male,Yes,Often,6-25,Yes,No,Not sure,Yes,No,No,Yes,Yes,25-34,R&D
+35,Male,No,Never,26-100,No,Yes,No,Don't know,No,No,Some of them,Yes,35-44,Operations
+38,Male,No,Often,26-100,Yes,No,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,35-44,Operations
+22,Male,Yes,Sometimes,101-500,No,Yes,Yes,No,No,No,Yes,Yes,18-24,Staff functions
+24,Male,No,Sometimes,101-500,No,Don't know,No,No,No,No,Some of them,Don't know,18-24,Staff functions
+22,Male,No,Never,1-5,No,Don't know,Not sure,No,No,Maybe,Yes,No,18-24,Sales
+31,Female,Yes,Often,26-100,Yes,Yes,Yes,No,Maybe,No,Some of them,Don't know,25-34,Operations
+23,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Maybe,No,Don't know,18-24,Production
+31,Female,Yes,Sometimes,101-500,No,Don't know,No,No,No,No,Some of them,Don't know,25-34,Staff functions
+28,Female,Yes,Rarely,501-1000,No,Yes,Yes,Yes,Maybe,No,Some of them,No,25-34,Management
+34,Male,Yes,Sometimes,6-25,No,No,Yes,No,No,No,Some of them,No,25-34,R&D
+32,Other,No,Sometimes,26-100,Yes,No,Yes,No,Yes,Maybe,No,No,25-34,Operations
+28,Male,Yes,Sometimes,26-100,Yes,Yes,Not sure,Don't know,Yes,No,Some of them,Don't know,25-34,Operations
+24,Female,Yes,Sometimes,101-500,No,No,No,No,Maybe,No,Some of them,Don't know,18-24,Staff functions
+56,Male,Yes,Rarely,6-25,No,Yes,Yes,No,Yes,Maybe,Some of them,Don't know,55-64,R&D
+31,Male,No,Sometimes,6-25,Yes,No,No,No,No,No,Yes,Yes,25-34,R&D
+34,Female,Yes,Sometimes,101-500,Yes,Yes,Yes,Don't know,Maybe,No,Yes,Yes,25-34,Staff functions
+28,Male,No,Never,26-100,No,No,No,No,No,No,Some of them,Don't know,25-34,Operations
+36,Male,Yes,Often,6-25,No,No,No,No,No,No,Yes,Yes,35-44,R&D
+30,Male,Yes,Often,26-100,No,No,No,No,No,No,Yes,Yes,25-34,Operations
+49,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,Yes,Yes,No,No,45-54,Sales
+57,Male,No,Never,26-100,No,Yes,Yes,Yes,Yes,Maybe,No,Don't know,55-64,Operations
+37,Male,No,Never,6-25,No,No,No,No,Yes,Maybe,No,Don't know,35-44,R&D
+25,Male,Yes,Sometimes,26-100,No,No,No,No,Maybe,No,Some of them,No,25-34,Operations
+30,Male,No,Sometimes,26-100,No,No,No,No,No,No,Some of them,Don't know,25-34,Operations
+22,Female,No,Often,6-25,No,No,No,No,No,No,Some of them,Don't know,18-24,R&D
+29,Male,Yes,Never,101-500,No,Don't know,Not sure,Don't know,Maybe,Maybe,No,No,25-34,Staff functions
+54,Male,Yes,Sometimes,1-5,Yes,Don't know,Not sure,No,No,No,Yes,Don't know,45-54,Sales
+29,Male,No,Rarely,1-5,No,No,No,No,No,Maybe,No,Yes,25-34,Sales
+32,Male,No,Never,1-5,Yes,No,No,No,No,No,Yes,Don't know,25-34,Sales
+30,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Maybe,No,Yes,Yes,25-34,Production
+20,Female,No,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Some of them,Yes,18-24,Production
+27,Male,No,Never,1-5,No,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,Sales
+32,Male,No,Never,More than 1000,No,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,25-34,Production
+26,Male,No,Never,1-5,Yes,No,No,No,Maybe,No,Yes,Yes,25-34,Sales
+30,Male,Yes,Sometimes,26-100,Yes,No,No,No,Maybe,Maybe,No,No,25-34,Operations
+26,Male,No,Never,26-100,No,No,No,No,Maybe,Maybe,No,Don't know,25-34,Operations
+26,Male,No,Never,26-100,No,No,Not sure,Don't know,No,No,No,Don't know,25-34,Operations
+23,Male,No,Sometimes,6-25,No,Don't know,Not sure,Don't know,Maybe,No,No,Don't know,18-24,R&D
+26,Female,No,Never,101-500,No,Don't know,No,Don't know,Maybe,No,No,Yes,25-34,Staff functions
+35,Male,No,Sometimes,26-100,No,Don't know,No,No,Maybe,Maybe,Some of them,No,35-44,Operations
+29,Female,Yes,Rarely,6-25,No,Don't know,No,No,Yes,No,No,Don't know,25-34,R&D
+45,Male,Yes,Often,1-5,Yes,Yes,Not sure,Yes,No,No,Yes,Yes,45-54,Sales
+33,Male,Yes,Rarely,26-100,Yes,No,No,No,Maybe,No,Some of them,Don't know,25-34,Operations
+23,Female,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Yes,Maybe,No,Don't know,18-24,Production
+33,Female,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Production
+49,Male,Yes,Sometimes,101-500,No,Yes,Not sure,Yes,Maybe,Maybe,Yes,Yes,45-54,Staff functions
+27,Female,Yes,Sometimes,6-25,Yes,Don't know,Not sure,Don't know,No,No,Yes,Yes,25-34,R&D
+23,Male,Yes,Sometimes,6-25,No,Yes,No,No,Maybe,Maybe,Some of them,Don't know,18-24,R&D
+29,Male,No,Never,1-5,Yes,No,No,No,No,No,Yes,Yes,25-34,Sales
+33,Male,Yes,Rarely,1-5,Yes,No,Yes,Yes,No,No,Yes,Yes,25-34,Sales
+37,Male,Yes,Sometimes,101-500,No,Yes,Yes,Don't know,Maybe,No,Yes,Don't know,35-44,Staff functions
+32,Male,Yes,Rarely,101-500,No,Don't know,No,No,Maybe,No,Yes,No,25-34,Staff functions
+26,Male,No,Never,26-100,No,Don't know,Not sure,No,Yes,Yes,No,No,25-34,Operations
+32,Male,Yes,Sometimes,1-5,Yes,Don't know,Not sure,Don't know,No,No,Yes,Don't know,25-34,Sales
+29,Male,Yes,Often,26-100,No,Yes,Yes,No,No,No,Yes,Yes,25-34,Operations
+30,Male,No,Never,101-500,No,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,Staff functions
+29,Male,No,Never,6-25,No,Yes,Yes,Yes,Maybe,No,Some of them,No,25-34,R&D
+32,Male,Yes,Sometimes,1-5,Yes,Yes,Yes,Don't know,Yes,Maybe,No,No,25-34,Sales
+25,Male,Yes,Never,6-25,Yes,Don't know,No,Don't know,Yes,No,Yes,No,25-34,R&D
+31,Male,No,Never,101-500,Yes,No,No,No,No,No,Some of them,No,25-34,Staff functions
+21,Male,No,Rarely,6-25,Yes,Don't know,No,No,Maybe,Maybe,Some of them,No,18-24,R&D
+30,Male,Yes,Sometimes,26-100,No,Don't know,No,No,Yes,Yes,No,No,25-34,Operations
+43,Male,Yes,Sometimes,1-5,Yes,No,No,No,Yes,No,No,No,35-44,Sales
+37,Male,Yes,Often,6-25,No,No,No,No,Yes,No,Yes,No,35-44,R&D
+33,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,No,No,Don't know,25-34,Operations
+37,Male,Yes,Sometimes,26-100,No,No,Yes,No,No,No,Yes,Yes,35-44,Operations
+39,Male,Yes,Sometimes,101-500,No,No,No,No,No,No,Some of them,Yes,35-44,Staff functions
+31,Male,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,Maybe,No,Yes,Don't know,25-34,Operations
+36,Male,Yes,Sometimes,101-500,Yes,Yes,Yes,No,Maybe,Maybe,Some of them,Don't know,35-44,Staff functions
+30,Male,Yes,Sometimes,26-100,Yes,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,25-34,Operations
+35,Male,Yes,Rarely,6-25,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,R&D
+19,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,No,No,No,Yes,Don't know,18-24,Operations
+37,Male,Yes,Sometimes,101-500,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Don't know,35-44,Staff functions
+40,Male,No,Never,6-25,No,No,No,No,No,No,Yes,Yes,35-44,R&D
+36,Male,No,Never,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Production
+26,Male,Yes,Sometimes,More than 1000,No,Yes,No,Don't know,Yes,Maybe,No,No,25-34,Production
+34,Male,No,Rarely,26-100,No,No,No,No,Maybe,Maybe,Some of them,Yes,25-34,Operations
+31,Male,No,Sometimes,1-5,Yes,No,Yes,No,No,No,No,Yes,25-34,Sales
+37,Male,Yes,Sometimes,1-5,No,No,No,No,No,No,Yes,Yes,35-44,Sales
+38,Male,Yes,Sometimes,1-5,No,No,No,No,Yes,Yes,No,No,35-44,Sales
+27,Female,Yes,Sometimes,101-500,No,Don't know,Not sure,Don't know,Yes,No,No,No,25-34,Staff functions
+33,Female,Yes,Sometimes,1-5,No,Yes,Yes,Yes,Maybe,Yes,No,No,25-34,Sales
+27,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,No,Don't know,25-34,Operations
+36,Female,Yes,Never,6-25,Yes,Yes,No,No,Maybe,Maybe,Some of them,No,35-44,R&D
+28,Male,No,Never,26-100,No,Don't know,Not sure,No,No,No,Yes,Don't know,25-34,Operations
+33,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,Maybe,Maybe,Yes,Yes,25-34,Sales
+37,Male,Yes,Rarely,6-25,No,No,No,No,Yes,No,Yes,No,35-44,R&D
+43,Other,No,Sometimes,6-25,Yes,Don't know,No,Don't know,Maybe,No,No,No,35-44,R&D
+43,Male,Yes,Never,26-100,No,Don't know,No,Don't know,No,No,Yes,Don't know,35-44,Operations
+33,Male,Yes,Sometimes,6-25,Yes,No,Yes,No,No,No,Yes,Don't know,25-34,R&D
+34,Male,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,No,No,Yes,Yes,25-34,Production
+25,Male,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,25-34,Operations
+39,Male,Yes,Never,More than 1000,No,Yes,Yes,Yes,No,No,Some of them,Yes,35-44,Production
+29,Male,No,Rarely,101-500,No,Don't know,Not sure,No,No,No,Yes,Don't know,25-34,Staff functions
+33,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Maybe,Maybe,Some of them,Don't know,25-34,Production
+37,Female,Yes,Often,6-25,Yes,Don't know,Not sure,No,Yes,No,Some of them,No,35-44,R&D
+22,Female,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Yes,Maybe,Some of them,No,18-24,Production
+38,Male,No,Never,26-100,No,Yes,Yes,No,Maybe,No,Yes,No,35-44,Operations
+32,Female,Yes,Often,101-500,No,Yes,No,Don't know,Yes,No,Yes,Don't know,25-34,Staff functions
+35,Female,Yes,Sometimes,101-500,Yes,Don't know,No,Don't know,Maybe,No,No,Yes,35-44,Staff functions
+23,Male,Yes,Sometimes,6-25,No,No,Yes,No,No,No,Yes,Yes,18-24,R&D
+28,Other,Yes,Sometimes,26-100,No,No,Yes,No,Yes,Maybe,Some of them,No,25-34,Operations
+41,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,No,Some of them,No,35-44,Production
+29,Male,No,Never,6-25,No,Don't know,No,No,Maybe,No,No,Don't know,25-34,R&D
+29,Male,Yes,Sometimes,101-500,No,No,No,No,No,No,Some of them,No,25-34,Staff functions
+28,Male,Yes,Never,6-25,Yes,No,Yes,No,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+36,Female,No,Sometimes,1-5,Yes,Don't know,Not sure,Don't know,Maybe,No,No,Don't know,35-44,Sales
+39,Female,No,Sometimes,26-100,No,Don't know,Not sure,Don't know,Yes,No,No,Don't know,35-44,Operations
+39,Male,Yes,Sometimes,501-1000,No,Yes,Yes,Yes,Maybe,No,Yes,Don't know,35-44,Management
+44,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,Yes,Yes,No,Yes,35-44,Sales
+26,Other,Yes,Sometimes,6-25,Yes,No,Not sure,Yes,No,No,Some of them,Yes,25-34,R&D
+35,Male,Yes,Often,1-5,No,No,Yes,No,No,No,Some of them,Yes,35-44,Sales
+35,Male,Yes,Often,1-5,No,No,Yes,No,No,No,Some of them,Yes,35-44,Sales
+38,Male,No,Never,More than 1000,Yes,No,Yes,No,Yes,Yes,No,Don't know,35-44,Production
+48,Other,No,Often,26-100,No,Don't know,No,No,Yes,Yes,Some of them,No,45-54,Operations
+20,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Yes,Yes,18-24,Operations
+40,Male,No,Sometimes,1-5,Yes,Don't know,Not sure,No,Yes,Maybe,No,Don't know,35-44,Sales
+29,Female,Yes,Rarely,6-25,No,Don't know,No,No,Maybe,No,No,Don't know,25-34,R&D
+40,Male,No,Never,101-500,No,Yes,Not sure,Don't know,Maybe,No,Some of them,Don't know,35-44,Staff functions
+29,Male,Yes,Rarely,6-25,No,No,Yes,No,No,No,Yes,Yes,25-34,R&D
+29,Female,Yes,Rarely,101-500,No,Yes,Not sure,No,No,No,Yes,Don't know,25-34,Staff functions
+34,Male,Yes,Sometimes,1-5,No,No,No,No,Yes,No,No,Don't know,25-34,Sales
+24,Female,Yes,Often,6-25,No,Yes,Yes,No,No,No,Yes,No,18-24,R&D
+36,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,No,35-44,Production
+36,Male,No,Sometimes,6-25,Yes,No,No,No,No,No,Yes,Don't know,35-44,R&D
+31,Female,Yes,Sometimes,101-500,No,Yes,Yes,No,No,No,Yes,Don't know,25-34,Staff functions
+35,Male,No,Sometimes,More than 1000,No,Don't know,Not sure,Don't know,Maybe,No,No,Don't know,35-44,Production
+37,Male,No,Sometimes,26-100,No,Don't know,Not sure,Don't know,Yes,Yes,No,No,35-44,Operations
+34,Male,Yes,Sometimes,101-500,No,Don't know,No,Don't know,Maybe,No,No,Don't know,25-34,Staff functions
+36,Male,Yes,Sometimes,1-5,No,No,No,No,No,No,No,Yes,35-44,Sales
+40,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,No,No,Yes,Yes,35-44,Sales
+40,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Some of them,Don't know,35-44,Production
+42,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,Maybe,No,No,Don't know,35-44,Sales
+26,Male,No,Sometimes,6-25,Yes,No,No,No,Yes,Maybe,Some of them,Don't know,25-34,R&D
+51,Male,No,Never,More than 1000,Yes,Yes,Yes,Yes,No,No,Yes,Yes,45-54,Production
+26,Male,Yes,Rarely,1-5,Yes,No,Not sure,Don't know,No,No,Yes,Yes,25-34,Sales
+33,Male,Yes,Often,6-25,Yes,No,Yes,No,Yes,No,Yes,No,25-34,R&D
+35,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,Maybe,Maybe,Some of them,Don't know,35-44,R&D
+32,Male,No,Sometimes,1-5,Yes,No,Yes,No,No,No,Some of them,No,25-34,Sales
+56,Male,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,No,Yes,Yes,55-64,Production
+32,Female,Yes,Sometimes,101-500,No,Don't know,No,No,Maybe,No,Some of them,Don't know,25-34,Staff functions
+30,Male,Yes,Sometimes,6-25,Yes,Don't know,Not sure,Don't know,Yes,No,No,Don't know,25-34,R&D
+31,Male,Yes,Never,26-100,No,Yes,Yes,Don't know,Maybe,No,No,Don't know,25-34,Operations
+29,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Yes,25-34,Operations
+30,Other,No,Never,26-100,Yes,Yes,Yes,Don't know,No,No,Yes,Yes,25-34,Operations
+37,Male,No,Never,501-1000,Yes,Yes,No,Don't know,Maybe,No,Yes,Yes,35-44,Management
+36,Male,No,Never,1-5,No,Yes,No,Don't know,No,No,Yes,Yes,35-44,Sales
+35,Male,Yes,Sometimes,26-100,Yes,Yes,Yes,Don't know,Maybe,Maybe,No,No,35-44,Operations
+31,Male,Yes,Rarely,6-25,No,Don't know,Not sure,No,No,No,Yes,Don't know,25-34,R&D
+39,Male,No,Sometimes,More than 1000,No,Yes,No,Yes,Maybe,Maybe,Yes,Don't know,35-44,Production
+32,Male,Yes,Rarely,1-5,Yes,No,Yes,No,Yes,No,No,Don't know,25-34,Sales
+30,Male,No,Never,101-500,No,Yes,No,Yes,Yes,Yes,No,No,25-34,Staff functions
+40,Male,Yes,Often,501-1000,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,35-44,Management
+33,Male,No,Never,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,Production
+34,Male,Yes,Sometimes,1-5,Yes,No,Not sure,No,Maybe,Maybe,Some of them,Don't know,25-34,Sales
+50,Male,No,Never,1-5,Yes,No,Yes,No,No,No,Yes,Yes,45-54,Sales
+24,Male,No,Sometimes,26-100,Yes,Don't know,No,Don't know,No,No,Yes,No,18-24,Operations
+43,Male,Yes,Rarely,26-100,No,No,No,No,Yes,Yes,No,No,35-44,Operations
+25,Female,Yes,Often,1-5,No,Yes,Yes,Yes,Maybe,Maybe,Some of them,Yes,25-34,Sales
+51,Male,No,Never,1-5,No,No,Yes,No,No,No,Some of them,Don't know,45-54,Sales
+49,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Maybe,No,No,45-54,Production
+25,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,No,No,25-34,Production
+36,Male,Yes,Rarely,501-1000,Yes,Yes,Yes,Don't know,Maybe,No,No,Don't know,35-44,Management
+48,Male,Yes,Never,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Yes,Yes,45-54,Production
+48,Male,Yes,Sometimes,6-25,No,No,No,No,Yes,No,No,No,45-54,R&D
+53,Male,Yes,Rarely,6-25,Yes,Yes,Yes,Yes,Maybe,Maybe,No,Don't know,45-54,R&D
+24,Female,Yes,Often,6-25,Yes,No,No,No,No,No,Yes,Don't know,18-24,R&D
+33,Male,Yes,Sometimes,26-100,No,Don't know,Yes,Yes,No,No,Yes,Don't know,25-34,Operations
+25,Female,Yes,Sometimes,6-25,No,Yes,Yes,No,No,No,Yes,Don't know,25-34,R&D
+30,Male,Yes,Sometimes,26-100,No,No,No,No,Yes,Maybe,No,No,25-34,Operations
+30,Male,No,Never,1-5,Yes,No,Yes,No,Maybe,Maybe,Some of them,Don't know,25-34,Sales
+34,Male,Yes,Sometimes,1-5,Yes,No,No,No,No,No,Some of them,Yes,25-34,Sales
+22,Female,Yes,Often,More than 1000,No,Don't know,Not sure,Don't know,Yes,Yes,No,Don't know,18-24,Production
+28,Male,No,Sometimes,6-25,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,25-34,R&D
+29,Male,No,Sometimes,More than 1000,No,Yes,No,No,Yes,Maybe,No,Don't know,25-34,Production
+31,Male,No,Never,101-500,No,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,Staff functions
+34,Male,No,Often,1-5,No,Don't know,No,Yes,No,No,Yes,Yes,25-34,Sales
+43,Other,Yes,Sometimes,101-500,Yes,Yes,Yes,Yes,Yes,Maybe,No,No,35-44,Staff functions
+38,Male,Yes,Sometimes,101-500,No,No,Not sure,No,Yes,Yes,Some of them,No,35-44,Staff functions
+26,Male,Yes,Sometimes,More than 1000,No,Don't know,Not sure,Yes,Maybe,No,Some of them,No,25-34,Production
+42,Male,Yes,Often,6-25,No,Don't know,No,Don't know,Yes,Maybe,No,Don't know,35-44,R&D
+32,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Maybe,No,Some of them,Don't know,25-34,Production
+44,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Yes,Maybe,Maybe,Yes,No,35-44,R&D
+28,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Don't know,Maybe,No,No,No,25-34,Production
+40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,No,Some of them,Don't know,35-44,Production
+31,Female,Yes,Sometimes,501-1000,No,Yes,Yes,Don't know,Maybe,No,Yes,Yes,25-34,Management
+32,Male,No,Sometimes,101-500,No,Yes,Yes,Yes,Yes,No,No,Don't know,25-34,Staff functions
+28,Male,Yes,Sometimes,More than 1000,No,Don't know,No,Don't know,Maybe,No,No,No,25-34,Production
+39,Male,Yes,Often,26-100,No,Yes,Yes,No,Yes,No,No,No,35-44,Operations
+43,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Production
+35,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Some of them,Don't know,35-44,Production
+40,Male,Yes,Sometimes,6-25,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,35-44,R&D
+34,Male,Yes,Rarely,26-100,No,No,Yes,No,No,No,Yes,Yes,25-34,Operations
+61,Male,Yes,Sometimes,1-5,Yes,No,No,No,Yes,Maybe,Yes,No,55-64,Sales
+36,Female,Yes,Rarely,6-25,No,Don't know,No,Don't know,Yes,Maybe,No,Don't know,35-44,R&D
+33,Male,Yes,Often,26-100,No,Don't know,Not sure,No,No,No,Yes,Yes,25-34,Operations
+34,Male,Yes,Rarely,1-5,Yes,Yes,Yes,Yes,No,No,Some of them,Yes,25-34,Sales
+26,Male,Yes,Rarely,More than 1000,No,Yes,Not sure,Don't know,No,No,Some of them,No,25-34,Production
+25,Male,No,Sometimes,6-25,Yes,No,Yes,No,No,No,Yes,Yes,25-34,R&D
+24,Male,No,Often,1-5,Yes,Don't know,Not sure,No,Maybe,No,Some of them,Don't know,18-24,Sales
+33,Male,Yes,Sometimes,1-5,Yes,No,Yes,No,Yes,Maybe,Some of them,No,25-34,Sales
+26,Female,Yes,Sometimes,1-5,Yes,No,No,No,Maybe,No,Yes,Yes,25-34,Sales
+25,Male,No,Never,6-25,Yes,Don't know,Not sure,Don't know,No,No,Yes,Don't know,25-34,R&D
+33,Female,Yes,Sometimes,1-5,Yes,No,Yes,Yes,No,No,Yes,Don't know,25-34,Sales
+43,Male,No,Sometimes,More than 1000,Yes,No,Not sure,No,Yes,Maybe,No,No,35-44,Production
+30,Male,Yes,Sometimes,6-25,No,No,Yes,No,Yes,Yes,No,Yes,25-34,R&D
+40,Male,Yes,Rarely,6-25,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,35-44,R&D
+49,Male,No,Never,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Yes,45-54,Production
+38,Other,No,Never,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Some of them,No,35-44,Production
+26,Male,No,Never,6-25,No,Yes,No,No,Maybe,No,No,Don't know,25-34,R&D
+28,Male,Yes,Often,26-100,No,No,No,No,Maybe,Maybe,Yes,No,25-34,Operations
+40,Male,Yes,Sometimes,1-5,Yes,No,No,No,Maybe,Maybe,Yes,No,35-44,Sales
+37,Female,Yes,Rarely,1-5,Yes,No,Yes,No,Yes,Maybe,Some of them,Don't know,35-44,Sales
+28,Male,Yes,Often,101-500,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Don't know,25-34,Staff functions
+27,Male,No,Never,26-100,No,Yes,Not sure,No,No,No,Yes,Yes,25-34,Operations
+29,Male,Yes,Sometimes,6-25,Yes,No,No,No,No,No,Yes,Yes,25-34,R&D
+39,Female,No,Rarely,501-1000,Yes,Don't know,Not sure,No,Yes,Yes,No,No,35-44,Management
+28,Male,No,Often,6-25,No,No,No,No,Yes,No,No,Yes,25-34,R&D
+23,Male,No,Sometimes,26-100,No,Yes,Not sure,Yes,No,No,No,Don't know,18-24,Operations
+30,Female,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,No,No,No,Yes,25-34,Operations
+20,Male,Yes,Sometimes,26-100,No,Don't know,No,No,Yes,No,No,Yes,18-24,Operations
+35,Male,No,Sometimes,1-5,No,Don't know,Not sure,Don't know,No,No,Yes,Don't know,35-44,Sales
+39,Male,Yes,Rarely,101-500,Yes,Yes,Yes,No,Maybe,No,Yes,Don't know,35-44,Staff functions
+32,Male,No,Rarely,501-1000,No,No,No,No,Yes,No,No,Don't know,25-34,Management
+25,Male,Yes,Often,6-25,Yes,Yes,Yes,Don't know,No,No,Yes,Don't know,25-34,R&D
+42,Male,Yes,Sometimes,6-25,Yes,Don't know,No,Don't know,Maybe,No,Yes,Don't know,35-44,R&D
+34,Male,Yes,Often,101-500,No,Yes,Yes,No,No,No,Yes,Don't know,25-34,Staff functions
+26,Female,Yes,Sometimes,26-100,Yes,Don't know,No,Don't know,Maybe,No,No,Don't know,25-34,Operations
+35,Male,Yes,Sometimes,1-5,No,No,Yes,No,Yes,Yes,Some of them,Yes,35-44,Sales
+34,Male,No,Never,501-1000,No,Don't know,No,Don't know,Maybe,No,Yes,Yes,25-34,Management
+34,Male,No,Sometimes,101-500,No,Don't know,No,No,Yes,No,No,Don't know,25-34,Staff functions
+39,Male,Yes,Sometimes,6-25,Yes,No,Yes,No,No,No,Yes,Yes,35-44,R&D
+33,Female,No,Never,1-5,Yes,No,Yes,Don't know,Maybe,No,Some of them,Yes,25-34,Sales
+38,Female,No,Sometimes,26-100,Yes,Don't know,Not sure,Don't know,No,No,Yes,Don't know,35-44,Operations
+31,Male,No,Sometimes,More than 1000,No,Yes,Not sure,Yes,Yes,Maybe,Some of them,Yes,25-34,Production
+30,Male,Yes,Sometimes,26-100,Yes,Yes,No,No,Maybe,No,No,Don't know,25-34,Operations
+25,Male,No,Rarely,26-100,Yes,Don't know,No,No,Yes,No,Some of them,Don't know,25-34,Operations
+19,Male,No,Never,26-100,Yes,Don't know,No,No,No,No,Some of them,No,18-24,Operations
+32,Male,No,Never,6-25,No,Yes,Yes,Yes,No,No,Yes,Yes,25-34,R&D
+37,Male,No,Sometimes,26-100,Yes,Don't know,No,No,Maybe,No,Some of them,No,35-44,Operations
+42,Male,Yes,Sometimes,6-25,Yes,Don't know,No,Don't know,Maybe,Maybe,Some of them,Don't know,35-44,R&D
+25,Female,No,Never,More than 1000,No,Yes,Yes,Yes,Maybe,No,Yes,Yes,25-34,Production
+19,Male,No,Sometimes,1-5,No,Don't know,Not sure,No,No,No,Yes,Don't know,18-24,Sales
+40,Female,No,Never,101-500,Yes,Yes,Yes,No,Yes,Yes,No,Don't know,35-44,Staff functions
+31,Male,Yes,Rarely,6-25,No,Don't know,Not sure,Don't know,No,No,Yes,Yes,25-34,R&D
+31,Female,Yes,Often,26-100,No,No,No,No,Yes,No,No,No,25-34,Operations
+35,Male,No,Sometimes,6-25,Yes,No,Yes,No,Maybe,No,Some of them,Don't know,35-44,R&D
+26,Male,Yes,Sometimes,26-100,Yes,No,No,No,No,No,Yes,Yes,25-34,Operations
+34,Female,No,Sometimes,1-5,No,No,Not sure,No,No,No,Yes,Yes,25-34,Sales
+28,Female,Yes,Sometimes,26-100,Yes,Don't know,No,No,Yes,No,Some of them,No,25-34,Operations
+40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,No,No,Don't know,35-44,Production
+26,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,Maybe,No,No,Don't know,25-34,R&D
+26,Female,Yes,Sometimes,101-500,No,Yes,Not sure,No,Maybe,No,No,Don't know,25-34,Staff functions
+33,Other,Yes,Sometimes,6-25,No,No,Not sure,No,No,No,Yes,Don't know,25-34,R&D
+28,Male,No,Sometimes,101-500,No,No,No,No,No,No,Some of them,Don't know,25-34,Staff functions
+39,Male,Yes,Sometimes,1-5,Yes,No,Yes,Yes,No,No,Yes,Yes,35-44,Sales
+26,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,No,No,No,Yes,No,25-34,Production
+35,Male,Yes,Often,More than 1000,No,Don't know,Not sure,No,No,No,Some of them,No,35-44,Production
+36,Male,No,Never,1-5,Yes,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,35-44,Sales
+39,Male,Yes,Sometimes,501-1000,No,Yes,Yes,Don't know,No,No,Yes,Yes,35-44,Management
+27,Male,No,Never,6-25,No,Don't know,No,Don't know,Maybe,No,Yes,Don't know,25-34,R&D
+33,Male,No,Never,6-25,Yes,Don't know,No,No,Maybe,No,Yes,Yes,25-34,R&D
+31,Male,Yes,Often,More than 1000,No,Yes,Not sure,Don't know,Maybe,No,No,Don't know,25-34,Production
+28,Female,Yes,Rarely,6-25,No,Yes,Yes,Yes,No,No,Some of them,Don't know,25-34,R&D
+27,Male,Yes,Sometimes,101-500,No,Don't know,Not sure,No,Maybe,No,No,No,25-34,Staff functions
+44,Male,No,Never,1-5,Yes,Don't know,No,No,No,No,No,Don't know,35-44,Sales
+25,Male,Yes,Often,6-25,Yes,Don't know,No,No,Maybe,No,No,Don't know,25-34,R&D
+24,Male,Yes,Sometimes,6-25,No,No,No,No,Maybe,No,Yes,Don't know,18-24,R&D
+34,Male,No,Never,6-25,Yes,Yes,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+39,Female,Yes,Sometimes,6-25,Yes,No,No,No,Maybe,Maybe,Some of them,No,35-44,R&D
+43,Male,No,Sometimes,More than 1000,Yes,Yes,Not sure,Yes,Maybe,No,No,Don't know,35-44,Production
+41,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,No,Yes,35-44,Production
+31,Male,Yes,Sometimes,101-500,No,Yes,Yes,No,Maybe,No,No,No,25-34,Staff functions
+40,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,No,No,35-44,Production
+43,Male,Yes,Sometimes,1-5,Yes,Yes,Not sure,Don't know,Maybe,Maybe,Some of them,Don't know,35-44,Sales
+27,Female,Yes,Often,More than 1000,No,Yes,Yes,Yes,Maybe,No,Some of them,No,25-34,Production
+37,Female,Yes,Sometimes,26-100,Yes,Yes,Yes,Don't know,Yes,Maybe,No,Don't know,35-44,Operations
+32,Male,Yes,Sometimes,1-5,No,No,No,No,Maybe,No,Yes,No,25-34,Sales
+25,Male,Yes,Often,1-5,No,No,Yes,No,Maybe,No,Yes,No,25-34,Sales
+29,Male,Yes,Often,1-5,No,Don't know,Not sure,Yes,No,Maybe,Yes,Yes,25-34,Sales
+41,Male,Yes,Sometimes,More than 1000,No,Don't know,No,No,No,No,Yes,Yes,35-44,Production
+32,Male,Yes,Sometimes,26-100,No,Yes,Yes,Don't know,No,No,Yes,Don't know,25-34,Operations
+28,Female,Yes,Sometimes,101-500,No,Yes,Yes,Don't know,Maybe,No,Some of them,Yes,25-34,Staff functions
+32,Male,Yes,Often,101-500,No,No,Yes,No,Yes,No,Yes,No,25-34,Staff functions
+25,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Yes,No,No,Yes,25-34,Production
+37,Male,Yes,Sometimes,101-500,No,Yes,No,Yes,No,No,Yes,Yes,35-44,Staff functions
+24,Male,Yes,Rarely,6-25,Yes,Don't know,No,No,No,No,Yes,Yes,18-24,R&D
+40,Male,Yes,Sometimes,More than 1000,No,Yes,Not sure,Don't know,Maybe,No,Some of them,Don't know,35-44,Production
+43,Male,No,Never,501-1000,No,Don't know,No,Don't know,No,No,Some of them,Yes,35-44,Management
+26,Male,No,Sometimes,101-500,No,Don't know,Not sure,No,Maybe,No,No,Don't know,25-34,Staff functions
+33,Female,Yes,Often,1-5,Yes,No,Yes,No,Yes,Yes,No,No,25-34,Sales
+35,Female,No,Sometimes,6-25,Yes,Don't know,No,No,No,No,Some of them,Yes,35-44,R&D
+45,Male,No,Never,6-25,Yes,Yes,No,No,Yes,Maybe,No,Don't know,45-54,R&D
+25,Male,Yes,Rarely,6-25,Yes,No,Yes,Don't know,Maybe,No,Some of them,Don't know,25-34,R&D
+50,Male,Yes,Sometimes,26-100,Yes,No,No,No,Maybe,Maybe,Yes,Don't know,45-54,Operations
+26,Male,Yes,Rarely,26-100,No,No,No,Don't know,No,No,Yes,Yes,25-34,Operations
+33,Female,Yes,Often,More than 1000,No,Yes,Yes,Don't know,Yes,No,No,Don't know,25-34,Production
+30,Male,No,Often,6-25,No,No,No,No,Maybe,Maybe,Some of them,Don't know,25-34,R&D
+33,Male,Yes,Sometimes,6-25,Yes,Yes,Yes,Don't know,No,No,Yes,Yes,25-34,R&D
+29,Male,Yes,Often,6-25,No,Yes,No,No,Maybe,Maybe,Some of them,No,25-34,R&D
+25,Male,Yes,Sometimes,1-5,Yes,Don't know,No,Don't know,No,No,Yes,Don't know,25-34,Sales
+24,Male,No,Sometimes,26-100,No,Yes,Yes,No,Maybe,No,No,Don't know,18-24,Operations
+40,Male,Yes,Never,101-500,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,Don't know,35-44,Staff functions
+46,Male,Yes,Sometimes,6-25,No,Don't know,Yes,Don't know,Yes,Maybe,Some of them,Don't know,45-54,R&D
+34,Male,No,Never,1-5,Yes,No,Yes,No,Yes,Yes,No,Don't know,25-34,Sales
+32,Male,Yes,Rarely,1-5,No,No,Yes,Yes,No,No,Yes,No,25-34,Sales
+33,Female,Yes,Never,101-500,No,Don't know,Not sure,Don't know,Maybe,No,Some of them,No,25-34,Staff functions
+26,Male,Yes,Often,1-5,No,No,No,No,Maybe,No,Yes,No,25-34,Sales
+20,Female,Yes,Sometimes,26-100,Yes,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,18-24,Operations
+37,Male,No,Sometimes,6-25,No,No,No,No,Maybe,No,Yes,Yes,35-44,R&D
+36,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,No,Maybe,Maybe,No,Don't know,35-44,Production
+27,Male,No,Rarely,26-100,No,No,Yes,Yes,Yes,No,No,No,25-34,Operations
+27,Male,No,Rarely,26-100,No,No,Yes,Yes,Yes,No,No,No,25-34,Operations
+25,Male,Yes,Sometimes,26-100,Yes,No,No,No,No,No,Yes,Yes,25-34,Operations
+23,Male,Yes,Sometimes,6-25,No,Don't know,Not sure,No,Maybe,No,No,Don't know,18-24,R&D
+26,Male,Yes,Often,26-100,No,No,Yes,No,No,No,Yes,Don't know,25-34,Operations
+29,Male,No,Rarely,More than 1000,No,Don't know,Not sure,Don't know,Maybe,Maybe,No,Don't know,25-34,Production
+26,Female,No,Sometimes,26-100,Yes,Don't know,No,No,Maybe,No,No,Don't know,25-34,Operations
+38,Male,Yes,Sometimes,1-5,No,No,Not sure,Don't know,No,No,Yes,Don't know,35-44,Sales
+32,Male,No,Rarely,6-25,No,Yes,Not sure,Don't know,Maybe,No,Some of them,Don't know,25-34,R&D
+32,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,Maybe,Some of them,Don't know,25-34,Production
+26,Male,No,Never,6-25,No,No,No,No,Yes,Maybe,No,Don't know,25-34,R&D
+38,Male,Yes,Rarely,101-500,No,Don't know,Not sure,Don't know,No,No,Yes,No,35-44,Staff functions
+32,Male,No,Never,6-25,Yes,Don't know,Not sure,No,No,No,Yes,Yes,25-34,R&D
+37,Male,No,Never,1-5,Yes,Don't know,Not sure,Don't know,Yes,Yes,Some of them,Don't know,35-44,Sales
+31,Male,Yes,Never,6-25,No,Don't know,Not sure,Don't know,No,No,Some of them,Don't know,25-34,R&D
+30,Male,Yes,Rarely,6-25,No,No,Yes,No,No,No,No,Don't know,25-34,R&D
+51,Male,No,Never,More than 1000,Yes,Don't know,No,Don't know,Yes,No,No,No,45-54,Production
+29,Male,Yes,Sometimes,26-100,No,Yes,Yes,No,Yes,No,Some of them,Don't know,25-34,Operations
+31,Male,No,Never,101-500,No,Yes,No,Yes,Maybe,Yes,No,Yes,25-34,Staff functions
+26,Male,Yes,Sometimes,6-25,Yes,Don't know,No,Don't know,Maybe,No,Some of them,Don't know,25-34,R&D
+32,Male,No,Sometimes,More than 1000,No,Yes,No,Don't know,Maybe,No,Yes,Don't know,25-34,Production
+34,Male,No,Never,More than 1000,Yes,Don't know,Not sure,No,Maybe,No,Some of them,Don't know,25-34,Production
+26,Male,No,Often,6-25,No,No,No,No,Yes,No,No,Yes,25-34,R&D
+32,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Don't know,Maybe,No,No,No,25-34,Production
+40,Female,Yes,Sometimes,26-100,No,Yes,Yes,Yes,No,No,Yes,Yes,35-44,Operations
+23,Male,Yes,Sometimes,1-5,No,No,No,No,Maybe,No,Yes,No,18-24,Sales
+26,Female,Yes,Rarely,101-500,No,Yes,No,No,Maybe,Maybe,No,No,25-34,Staff functions
+29,Male,No,Never,26-100,No,No,No,Don't know,No,No,Yes,No,25-34,Operations
+40,Male,No,Sometimes,1-5,Yes,No,Yes,No,No,No,Some of them,Don't know,35-44,Sales
+25,Female,Yes,Sometimes,26-100,Yes,No,No,No,Maybe,Maybe,Some of them,No,25-34,Operations
+32,Female,Yes,Sometimes,26-100,No,Yes,Yes,No,Maybe,Maybe,No,No,25-34,Operations
+35,Female,Yes,Sometimes,1-5,Yes,No,No,No,Maybe,Maybe,Some of them,Yes,35-44,Sales
+28,Female,Yes,Often,6-25,No,No,Yes,No,Yes,Maybe,Some of them,Don't know,25-34,R&D
+56,Female,No,Rarely,1-5,Yes,Don't know,Not sure,Don't know,Maybe,Maybe,No,Don't know,55-64,Sales
+38,Male,Yes,Sometimes,26-100,Yes,Yes,No,No,Maybe,No,Some of them,Don't know,35-44,Operations
+40,Male,Yes,Sometimes,6-25,No,Yes,Yes,No,Maybe,No,No,Yes,35-44,R&D
+44,Male,Yes,Sometimes,101-500,No,Yes,Yes,Yes,Maybe,No,Some of them,Don't know,35-44,Staff functions
+34,Male,No,Sometimes,More than 1000,No,Yes,Not sure,Yes,Maybe,No,No,Don't know,25-34,Production
+37,Male,No,Never,26-100,Yes,Don't know,No,No,No,No,Yes,Don't know,35-44,Operations
+38,Male,No,Never,26-100,No,Don't know,Not sure,Don't know,No,No,Yes,No,35-44,Operations
+35,Female,No,Rarely,1-5,No,Don't know,No,No,Maybe,No,No,No,35-44,Sales
+34,Male,Yes,Often,6-25,No,No,No,No,Yes,Maybe,Yes,No,25-34,R&D
+32,Male,Yes,Often,26-100,Yes,Yes,Not sure,Don't know,Yes,Maybe,No,Don't know,25-34,Operations
+28,Male,Yes,Often,101-500,Yes,No,Yes,No,Yes,No,No,No,25-34,Staff functions
+28,Female,Yes,Rarely,6-25,No,Yes,No,No,Yes,Yes,No,No,25-34,R&D
+34,Male,Yes,Never,1-5,Yes,No,No,No,Maybe,No,Yes,Don't know,25-34,Sales
+32,Male,Yes,Sometimes,6-25,No,No,No,No,No,No,Yes,Don't know,25-34,R&D
+23,Male,Yes,Sometimes,1-5,No,No,Yes,No,Maybe,Maybe,Yes,No,18-24,Sales
+33,Male,No,Often,101-500,No,No,Yes,No,No,No,Yes,Don't know,25-34,Staff functions
+29,Male,Yes,Sometimes,26-100,No,Don't know,Not sure,No,Maybe,No,No,No,25-34,Operations
+45,Male,No,Never,More than 1000,Yes,Don't know,Not sure,No,Yes,No,Some of them,No,45-54,Production
+31,Male,No,Sometimes,More than 1000,No,Don't know,No,No,Yes,Yes,No,No,25-34,Production
+33,Male,Yes,Often,26-100,Yes,Yes,Yes,No,Maybe,No,No,Don't know,25-34,Operations
+42,Male,No,Never,26-100,No,No,Yes,No,Yes,Yes,Some of them,No,35-44,Operations
+38,Male,Yes,Sometimes,More than 1000,Yes,Yes,No,Yes,No,No,Yes,Don't know,35-44,Production
+46,Male,Yes,Often,26-100,No,Don't know,No,No,Maybe,No,No,No,45-54,Operations
+46,Male,Yes,Sometimes,101-500,Yes,Don't know,Not sure,Don't know,No,No,Yes,Don't know,45-54,Staff functions
+41,Female,Yes,Rarely,1-5,Yes,Don't know,Yes,Yes,No,No,Yes,Yes,35-44,Sales
+23,Male,No,Never,26-100,No,Don't know,No,No,Maybe,No,Some of them,Yes,18-24,Operations
+24,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Maybe,No,No,Yes,18-24,Production
+23,Female,Yes,Rarely,26-100,No,No,Yes,No,No,No,Some of them,Don't know,18-24,Operations
+32,Female,No,Never,More than 1000,No,Yes,Yes,Yes,Maybe,No,Some of them,Don't know,25-34,Production
+25,Male,Yes,Sometimes,26-100,No,Don't know,Yes,No,Yes,No,Some of them,Don't know,25-34,Operations
+23,Female,Yes,Sometimes,6-25,No,No,Yes,Yes,No,No,Yes,Yes,18-24,R&D
+24,Other,Yes,Sometimes,6-25,Yes,No,No,No,Maybe,Maybe,Some of them,Don't know,18-24,R&D
+23,Male,Yes,Rarely,6-25,No,No,Yes,No,No,No,Yes,Don't know,18-24,R&D
+23,Male,Yes,Often,26-100,No,Yes,Yes,Don't know,Maybe,No,Some of them,Don't know,18-24,Operations
+60,Male,Yes,Often,More than 1000,Yes,Don't know,No,Don't know,Maybe,Maybe,No,Don't know,55-64,Production
+28,Male,No,Sometimes,26-100,No,No,Yes,No,Yes,Maybe,No,No,25-34,Operations
+30,Male,No,Sometimes,501-1000,No,Don't know,No,No,Maybe,No,Yes,Don't know,25-34,Management
+31,Male,Yes,Sometimes,101-500,No,Don't know,No,No,No,No,No,Don't know,25-34,Staff functions
+31,Male,Yes,Often,6-25,Yes,No,No,No,Maybe,No,No,Don't know,25-34,R&D
+28,Male,Yes,Rarely,26-100,No,Don't know,No,Don't know,Maybe,No,No,Don't know,25-34,Operations
+43,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,No,Yes,Don't know,35-44,Production
+32,Male,No,Never,101-500,No,Yes,Not sure,Yes,No,No,Some of them,Don't know,25-34,Staff functions
+36,Male,Yes,Often,6-25,No,No,No,No,Yes,No,No,Don't know,35-44,R&D
+41,Female,Yes,Sometimes,26-100,No,Yes,No,Don't know,Yes,Maybe,No,Don't know,35-44,Operations
+30,Male,Yes,Sometimes,26-100,No,Yes,Yes,No,No,No,Yes,Yes,25-34,Operations
+30,Male,Yes,Often,26-100,No,Yes,Not sure,Yes,No,No,Yes,Yes,25-34,Operations
+29,Male,Yes,Sometimes,101-500,Yes,Yes,Yes,No,Yes,No,No,No,25-34,Staff functions
+32,Male,Yes,Often,26-100,Yes,Yes,Yes,No,No,No,Yes,Yes,25-34,Operations
+34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,No,No,25-34,Production
